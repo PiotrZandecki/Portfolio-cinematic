@@ -7,6 +7,17 @@ const productionMediaBaseline = JSON.parse(
   await readFile(new URL("./fixtures/production-media-sha256.json", import.meta.url), "utf8"),
 );
 
+const siteIconBaseline = {
+  ico: {
+    bytes: 16870,
+    sha256: "5424a18f4b07758a3d7a1033f2258d63ff666171a01182323833774dd1399d3a",
+  },
+  svg: {
+    bytes: 505,
+    sha256: "d31b5ff1cefa3b6dd3150a300abee595a77f70252a425816b735c67a598707b3",
+  },
+};
+
 async function readRoute(path) {
   if (path === "/robots.txt" || path === "/sitemap.xml") {
     return readFile(new URL(`../out${path}`, import.meta.url), "utf8");
@@ -139,6 +150,27 @@ test("exports robots and sitemap discovery files", async () => {
   const sitemap = await readRoute("/sitemap.xml");
   assert.match(sitemap, /https:\/\/zandeckidev\.pl\/pl/);
   assert.match(sitemap, /https:\/\/zandeckidev\.pl\/privacy/);
+});
+
+test("exports verified site icons on every document route", async () => {
+  assert.deepEqual(await fileIntegrity("../app/favicon.ico"), siteIconBaseline.ico);
+  assert.deepEqual(await fileIntegrity("../app/icon.svg"), siteIconBaseline.svg);
+  assert.deepEqual(await fileIntegrity("../out/favicon.ico"), siteIconBaseline.ico);
+  assert.deepEqual(await fileIntegrity("../out/icon.svg"), siteIconBaseline.svg);
+
+  for (const path of ["/", "/pl", "/privacy", "/pl/privacy", "/cookies", "/pl/cookies", "/404"]) {
+    const html = await readRoute(path);
+    assert.match(
+      html,
+      /<link rel="icon" href="\/favicon\.ico\?favicon\.[^"]+\.ico" sizes="256x256" type="image\/x-icon"\/>/i,
+      path,
+    );
+    assert.match(
+      html,
+      /<link rel="icon" href="\/icon\.svg\?icon\.[^"]+\.svg" sizes="any" type="image\/svg\+xml"\/>/i,
+      path,
+    );
+  }
 });
 
 test("ships only byte-identical approved EMBER production media", async () => {
