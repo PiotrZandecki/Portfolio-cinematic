@@ -1,0 +1,122 @@
+{
+  "media/aurora/arrival/arrival-desktop.webm": {
+    "bytes": 2229160,
+    "sha256": "9628f62b9b43c8c82a5a9225064b5fc7984850e3826e87061163dea6b82b5ad4"
+  },
+  "media/aurora/arrival/arrival-desktop.webp": {
+    "bytes": 106282,
+    "sha256": "7af30ed879e23ef566901415591e125f2631a3710e4d1c3e058cc5065a9c4b87"
+  },
+  "media/aurora/arrival/arrival-mobile.webm": {
+    "bytes": 1247658,
+    "sha256": "5ad4fb7ccdecaf0bf5119ed1036b0b2d806ffa3bcfb953fd4e781ce34032ca14"
+  },
+  "media/aurora/arrival/arrival-mobile.webp": {
+    "bytes": 38346,
+    "sha256": "0d1c1e7f9244a58f5c54b8d5769728d4dc0c65be1ca3edcf3341cd1efc164506"
+  },
+  "media/aurora/service/service-desktop.webm": {
+    "bytes": 1711560,
+    "sha256": "0494946410c0340da91b3fc2c639eb713830a383066e07058eb5f7da0ee3ab16"
+  },
+  "media/aurora/service/service-desktop.webp": {
+    "bytes": 66292,
+    "sha256": "dc3df1764227921d38fb94f6cc6b0e147631d8df01ef98c62c2d0336c2c69c45"
+  },
+  "media/aurora/service/service-mobile.webm": {
+    "bytes": 1064375,
+    "sha256": "501591f401237abb709b0b2f7bfead7630e97e534a8706a9931c0f302685272f"
+  },
+  "media/aurora/service/service-mobile.webp": {
+    "bytes": 37394,
+    "sha256": "fdcc980472fcfc43928e39f6805c6f9e0d2074499d62d020c91b9a9351dc42e8"
+  },
+  "media/ember/ember-opening-final-desktop.webm": {
+    "bytes": 5456289,
+    "sha256": "86c22b0c348a43964d2da59233e7315ca2ad6d2fb844076c2cbb1bea557128cd"
+  },
+  "media/ember/ember-opening-final-desktop.webp": {
+    "bytes": 140910,
+    "sha256": "de018d5476e791985bbad327a45f942488e0ca10fff76b21fe691952cb5440be"
+  },
+  "media/ember/ember-opening-final-mobile.webm": {
+    "bytes": 1932452,
+    "sha256": "42ef6252e7ac0abae2b3eea6f3fa6887fc42c3e99c35379cff1b74771d70257b"
+  },
+  "media/ember/ember-opening-final-mobile.webp": {
+    "bytes": 49164,
+    "sha256": "39fc4ce1a21c23aeb8ae5612cba3a251ccdace94f9e2d645a7df1aae417943bc"
+  },
+  "media/greenhouse/gallery/gallery-desktop.webm": {
+    "bytes": 1159255,
+    "sha256": "47970752c7488910b456f53b6aa61e706b6ee83361703cd9c45853b2388aba75"
+  },
+  "media/greenhouse/gallery/gallery-desktop.webp": {
+    "bytes": 323488,
+    "sha256": "4f7238ce5cd22d08bc16d7131734b9b205229765fb5314172ea2b2109d52f5c0"
+  },
+  "media/greenhouse/place/place-desktop.webm": {
+    "bytes": 3564463,
+    "sha256": "d4c7e5172a342737424b650c7b7ad3904afb100bbf5e034ec587ab777f6d1d9f"
+  },
+  "media/greenhouse/place/place-desktop.webp": {
+    "bytes": 199436,
+    "sha256": "e102d39313ac16c1bd8ff8c7f38160f9c91c871de473bcb291ac98f0309cbddd"
+  },
+  "media/greenhouse/place/place-mobile.webm": {
+    "bytes": 2613437,
+    "sha256": "73ce7cc2410afcfca7cce3d0f7859a4af8dc4f258bf357c2fe50aab379d4b073"
+  },
+  "media/greenhouse/place/place-mobile.webp": {
+    "bytes": 84930,
+    "sha256": "2c70440e4144a1a9b3e225d983edee41875f4401608395b92c18ca1b1dd6afe6"
+  },
+  "media/showroom/northline/northline-desktop.webm": {
+    "bytes": 1808804,
+    "sha256": "c288d5ec086352e94dbc1be4763f328d4f2b902797c1fb19b0c00da18a31cb2b"
+  },
+  "media/showroom/northline/northline-desktop.webp": {
+    "bytes": 209842,
+    "sha256": "6b99b3659fd44bf09cb5386cd08ca0b923cc017961c0b29a9d81b27e5322150a"
+  },
+  "media/showroom/northline/northline-mobile.webm": {
+    "bytes": 704656,
+    "sha256": "33b3aca97fba707eca5d04d613a1a90d3861221be671c2bbd250445b9c477c22"
+  },
+  "media/showroom/northline/northline-mobile.webp": {
+    "bytes": 64730,
+    "sha256": "d43bee57944d0809f8eeed8529bbb60786664b3d957b26f531621b9cae5610e9"
+  },
+  "media/showroom/roastery/roastery-desktop.webm": {
+    "bytes": 3079838,
+    "sha256": "ad3ad23cdab2cb8b9243998102617d56a4a5dd1fe883e0f31179414dd1ac7413"
+  },
+  "media/showroom/roastery/roastery-desktop.webp": {
+    "bytes": 205118,
+    "sha256": "4b79216a07d5aa227f119fd74d190c2d33982e66d7b21da88c904374e6335d89"
+  },
+  "media/showroom/roastery/roastery-mobile.webm": {
+    "bytes": 1035808,
+    "sha256": "060640f3bfaa0ef4a3f505e0e32e02c81b8fe15142f7f530d4baaaaed5351998"
+  },
+  "media/showroom/roastery/roastery-mobile.webp": {
+    "bytes": 73316,
+    "sha256": "18bbe998c1844fb9bd2d6c835c28763069e5401cdf39f8ec7aceb14b2c147d09"
+  },
+  "media/showroom/velocity/velocity-desktop.webm": {
+    "bytes": 2558916,
+    "sha256": "d249ef7891f30d0d8029796ed12ebbbe217049fa3d33b1daa71778c4d1ea974b"
+  },
+  "media/showroom/velocity/velocity-desktop.webp": {
+    "bytes": 379520,
+    "sha256": "051efce7f9da9c555d27bcf3ffbd46b4ed91481afa1ad64d409f35f83c8cc449"
+  },
+  "media/showroom/velocity/velocity-mobile.webm": {
+    "bytes": 1411083,
+    "sha256": "b7805613c28b21fa900bebbe38701f5932b0044fa855137fdb7a97a064333a2e"
+  },
+  "media/showroom/velocity/velocity-mobile.webp": {
+    "bytes": 48158,
+    "sha256": "36a2db819c5963109e59dd7f078521fb92d9b2bb09858ddc8d389838c9ec0ae4"
+  }
+}

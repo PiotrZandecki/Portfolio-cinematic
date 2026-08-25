@@ -1,0 +1,61 @@
+# dependencies
+/node_modules/
+/.pnp
+.pnp.*
+/.yarn/*
+!/.yarn/patches
+!/.yarn/plugins
+!/.yarn/releases
+!/.yarn/versions
+
+# Next.js build and static export
+/.next/
+/out/
+
+# testing and browser output
+/coverage/
+/playwright-report/
+/test-results/
+/blob-report/
+/.nyc_output/
+
+# raw capture output and QA evidence
+/capture/output/
+
+# local caches and compiler state
+/.npm-cache/
+/.cache/
+/.turbo/
+*.tsbuildinfo
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# credentials and private keys
+*.pem
+*.key
+
+# logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# local hosting state
+/.vercel/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editor-local state
+/.idea/
+/.vscode/*
+!/.vscode/extensions.json
+!/.vscode/settings.json
+!/.vscode/tasks.json
+!/.vscode/launch.json
